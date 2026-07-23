@@ -147,7 +147,7 @@ int main(int argc, char *argv[]) {
         std::cout << "  stats                      显示性能统计\n";
         std::cout << "  clear                      清空结果集\n";
         std::cout << "  demo                       运行演示\n";
-        std::cout << "  resident [on|off]         切换常驻内存扫描(反检测): 仅扫描 RAM 页, 跳过 swap 页\n";
+        std::cout << "  resident [on|off]          切换常驻内存扫描(反检测): 仅扫描 RAM 页, 跳过非驻留页\n";
         std::cout << "  help                       帮助\n";
         std::cout << "  exit                       退出\n";
     };
